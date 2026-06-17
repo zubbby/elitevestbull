@@ -2,7 +2,7 @@
 import { logEmailNotificationsFromResponse } from '../utils/emailConsole';
 
 const api = axios.create({
-  baseURL: 'https://api.ElitevestBull.com/api/',
+  baseURL: 'https://elitevest.ElitevestBull.com/api/',
   headers: {
     'Content-Type': 'application/json',
   },
