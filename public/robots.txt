@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /dashboard
+Disallow: /analytics
+Disallow: /deposit
+Disallow: /withdrawal
+Disallow: /affiliate
+
+Sitemap: https://www.evalrexportfolio.com/sitemap.xml

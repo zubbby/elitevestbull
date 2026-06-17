@@ -1,0 +1,41 @@
+.tradingview-ticker-bar {
+  width: 100%;
+  height: var(--public-ticker-height, 46px);
+  min-height: var(--public-ticker-height, 46px);
+  max-height: var(--public-ticker-height, 46px);
+  flex-shrink: 0;
+  background: var(--surface-color);
+  border-bottom: 1px solid var(--border-color);
+  overflow: hidden;
+  line-height: 0;
+}
+
+.tradingview-ticker-inner {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  line-height: 0;
+}
+
+.tradingview-ticker-inner .tradingview-widget-container__widget {
+  width: 100% !important;
+  height: 100% !important;
+}
+
+.tradingview-ticker-inner iframe {
+  display: block;
+  width: 100% !important;
+  height: var(--public-ticker-height, 46px) !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: none !important;
+  vertical-align: top;
+}
+
+/* TradingView sometimes injects a copyright link below the tape */
+.tradingview-ticker-inner a[href*='tradingview.com'],
+.tradingview-ticker-inner .tradingview-widget-copyright {
+  display: none !important;
+}

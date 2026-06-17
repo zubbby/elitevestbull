@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 40" fill="none">
+  <!-- Icon Mark -->
+  <rect width="40" height="40" rx="9" fill="#2563eb"/>
+  <path d="M11 10h18v3.6H15.2v4.4H27v3.6H15.2v4.8H29V30H11V10z" fill="#fff"/>
+  <!-- Wordmark -->
+  <text x="52" y="29" font-family="Inter, system-ui, sans-serif" font-size="22" font-weight="700" letter-spacing="-0.03em" fill="currentColor">Evalrex Portfolio</text>
+</svg>
