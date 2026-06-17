@@ -8,8 +8,7 @@ const PlanCard = ({ plan, showCta = true, compact = false, featured = false }) =
       <p className="mkt-plan-card__tier">{plan.plan_type} plan</p>
       <h3 className="mkt-plan-card__name">{plan.name}</h3>
       <p className="mkt-plan-card__rate">
-        {plan.daily_return_percent}%
-        <span> / day (guaranteed)</span>
+        <span>Guaranteed plan benefits</span>
       </p>
     </div>
     <div className="mkt-plan-card__body">
@@ -28,10 +27,6 @@ const PlanCard = ({ plan, showCta = true, compact = false, featured = false }) =
             ? `$${Number(plan.welcome_bonus_amount).toLocaleString()}`
             : '—'}
         </span>
-      </div>
-      <div className="mkt-plan-card__row">
-        <span className="text-secondary">Projected term return</span>
-        <span className="font-semibold">+{plan.total_return_percent}%</span>
       </div>
     </div>
     {showCta && (

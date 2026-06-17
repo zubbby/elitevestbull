@@ -33,12 +33,11 @@ const delay = (ms) => new Promise((r) => setTimeout(r, ms));
 function planQualificationMessage(plan) {
   if (!plan) return '';
   const name = plan.name || '';
-  const pct = parseFloat(plan.daily_return_percent || 0).toFixed(1);
   const bonus = parseFloat(plan.welcome_bonus_amount || 0);
   if (bonus > 0) {
-    return `Your balance qualifies for the ${name} with ${pct}% daily returns and a $${bonus.toFixed(0)} welcome bonus.`;
+    return `Your balance qualifies for the ${name} and includes a $${bonus.toFixed(0)} welcome bonus.`;
   }
-  return `Your balance qualifies for the ${name} with ${pct}% daily returns.`;
+  return `Your balance qualifies for the ${name}.`;
 }
 
 const Investments = ({ theme, toggleTheme }) => {
@@ -379,7 +378,7 @@ const Investments = ({ theme, toggleTheme }) => {
                     >
                       <div>
                         <p style={{ fontWeight: 700, fontSize: '0.88rem', marginBottom: '0.15rem' }}>{inv.plan?.name}</p>
-                        <p style={{ fontSize: '0.7rem', color: 'var(--text-secondary)' }}>{inv.plan?.duration_days}d term · {inv.plan?.daily_return_percent}% / day</p>
+                        <p style={{ fontSize: '0.7rem', color: 'var(--text-secondary)' }}>{inv.plan?.duration_days}d term</p>
                       </div>
                       <span style={{ fontWeight: 700 }}>{fmt(inv.amount)}</span>
                       <span style={{ fontWeight: 600, color: '#10b981' }}>{fmt(inv.daily_return)}</span>
@@ -563,8 +562,6 @@ const Investments = ({ theme, toggleTheme }) => {
                             <span style={{ fontWeight: 700 }}>{fmt(flowPreview.balance)}</span>
                             <span style={{ color: 'var(--text-secondary)' }}>Assigned plan</span>
                             <span style={{ fontWeight: 700 }}>{flowPreview.plan.name}</span>
-                            <span style={{ color: 'var(--text-secondary)' }}>Daily ROI</span>
-                            <span style={{ fontWeight: 700 }}>{flowPreview.plan.daily_return_percent}%</span>
                             <span style={{ color: 'var(--text-secondary)' }}>Welcome bonus</span>
                             <span style={{ fontWeight: 700 }}>{parseFloat(flowPreview.welcome_bonus_amount) > 0 ? fmt(flowPreview.welcome_bonus_amount) : 'None'}</span>
                             <span style={{ color: 'var(--text-secondary)' }}>Expected daily</span>

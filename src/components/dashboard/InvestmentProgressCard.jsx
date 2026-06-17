@@ -31,7 +31,6 @@ export function InvestmentProgressCard({ investment }) {
       <div style={{ marginTop: '1rem' }}>
         <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.75rem', color: 'var(--text-secondary)', marginBottom: '0.35rem' }}>
           <span>Progress</span>
-          <span>{progress}%</span>
         </div>
         <div
           style={{
