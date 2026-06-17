@@ -1,4 +1,4 @@
-import { useState } from 'react';
+﻿import { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
 import { Eye, EyeOff } from 'lucide-react';
@@ -32,7 +32,7 @@ const Login = () => {
   return (
     <AuthLayout
       title="Welcome back"
-      subtitle="Sign in to your Evalrex Portfolio account"
+      subtitle="Sign in to your ElitevestBull account"
       footer={
         <div style={{ marginTop: '2rem', textAlign: 'center', fontSize: '0.85rem', color: 'var(--text-secondary)' }}>
           Don&apos;t have an account?{' '}
@@ -95,3 +95,4 @@ const Login = () => {
 };
 
 export default Login;
+

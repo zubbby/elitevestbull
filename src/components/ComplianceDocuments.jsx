@@ -1,4 +1,4 @@
-import { motion } from 'framer-motion';
+﻿import { motion } from 'framer-motion';
 import { BadgeCheck, FileCheck, ExternalLink, Shield } from 'lucide-react';
 import { COMPANY } from '../content/company';
 import './ComplianceDocuments.css';
@@ -78,7 +78,7 @@ const ComplianceDocuments = ({ showIntro = true, className = '' }) => (
         <DocumentCard
           eyebrow="Certificate of Registration"
           title="New Zealand company registration"
-          description="This certificate confirms that Evalrex Portfolio is registered with the New Zealand Companies Office. It establishes our legal entity, registered name, and incorporation details—foundational evidence that we operate as a formally constituted business under New Zealand law."
+          description="This certificate confirms that ElitevestBull is registered with the New Zealand Companies Office. It establishes our legal entity, registered name, and incorporation details—foundational evidence that we operate as a formally constituted business under New Zealand law."
           previewSrc={COMPANY.documents.certificatePreview}
           documentHref={COMPANY.documents.certificateOfRegistration}
           viewLabel="View Certificate"
@@ -103,3 +103,4 @@ const ComplianceDocuments = ({ showIntro = true, className = '' }) => (
 );
 
 export default ComplianceDocuments;
+

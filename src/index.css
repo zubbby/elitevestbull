@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap');
+﻿@import url('https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap');
 @import "tailwindcss";
 
 @theme {
@@ -14,7 +14,7 @@
   --shadow-elevated: var(--shadow-lg);
 }
 /* ================================================================
-   EVALREX PORTFOLIO — DESIGN SYSTEM
+   ElitevestBull — DESIGN SYSTEM
    Premium 2026 tokens, utilities, and component base styles
    ================================================================ */
 
@@ -749,3 +749,4 @@ h1 { letter-spacing: -0.04em; }
 
 /* ── Utility: space-y ── */
 .space-y-5 > * + * { margin-top: 1.25rem; }
+

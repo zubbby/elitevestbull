@@ -1,4 +1,4 @@
-User-agent: *
+﻿User-agent: *
 Allow: /
 Disallow: /dashboard
 Disallow: /analytics
@@ -6,4 +6,5 @@ Disallow: /deposit
 Disallow: /withdrawal
 Disallow: /affiliate
 
-Sitemap: https://www.evalrexportfolio.com/sitemap.xml
+Sitemap: https://www.ElitevestBull.com/sitemap.xml
+

@@ -33,7 +33,7 @@ import { useAuth } from './context/AuthContext'
 import { initVisitorTracking, trackPageView } from './utils/tracking'
 import { Spinner } from './components/ui'
 
-const THEME_KEY = 'evalrex-theme';
+const THEME_KEY = 'elitevestbull-theme';
 
 function ProtectedRoute({ children }) {
   const { user, loading } = useAuth();

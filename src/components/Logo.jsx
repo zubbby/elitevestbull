@@ -1,4 +1,4 @@
-const Logo = ({ size = 32, variant = 'full', className = '' }) => {
+﻿const Logo = ({ size = 32, variant = 'full', className = '' }) => {
   const icon = (
     <img
       src="/logo.png"
@@ -38,10 +38,11 @@ const Logo = ({ size = 32, variant = 'full', className = '' }) => {
           lineHeight: 1.1,
         }}
       >
-        Evalrex Portfolio
+        ElitevestBull
       </span>
     </div>
   );
 };
 
 export default Logo;
+

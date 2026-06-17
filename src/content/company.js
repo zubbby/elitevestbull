@@ -1,4 +1,4 @@
-/**
+﻿/**
  * Verifiable company details only. Replace bracketed placeholders with
  * information from your New Zealand registration and compliance records.
  */
@@ -59,13 +59,13 @@ export const INVESTMENT_SECTORS = [
 ];
 
 export const COMPANY = {
-  legalName: 'Evalrex Portfolio',
-  tradingName: 'Evalrex Portfolio',
+  legalName: 'ElitevestBull',
+  tradingName: 'ElitevestBull',
   jurisdiction: 'New Zealand',
   jurisdictionLong:
-    'Evalrex Portfolio operates from New Zealand and serves clients in accordance with applicable New Zealand law.',
+    'ElitevestBull operates from New Zealand and serves clients in accordance with applicable New Zealand law.',
   focusStatement:
-    'Evalrex Portfolio facilitates client investment across crypto mining, agricultural extension, real estate development, oil & gas, and gold.',
+    'ElitevestBull facilitates client investment across crypto mining, agricultural extension, real estate development, oil & gas, and gold.',
   sectorNames:
     'Crypto Mining · Agricultural Extension · Real Estate · Oil & Gas · Gold',
   heroEyebrow:
@@ -79,10 +79,10 @@ export const COMPANY = {
   phoneDisplay: '+64 21 735 4964',
 
   email: {
-    general: 'info@evalrexportfolio.com',
-    support: 'support@evalrexportfolio.com',
-    privacy: 'privacy@evalrexportfolio.com',
-    legal: 'legal@evalrexportfolio.com',
+    general: 'info@ElitevestBull.com',
+    support: 'support@ElitevestBull.com',
+    privacy: 'privacy@ElitevestBull.com',
+    legal: 'legal@ElitevestBull.com',
   },
 
   businessHours: 'Monday–Friday, 9:00am–5:00pm (NZST/NZDT)',
@@ -242,7 +242,7 @@ export const HOME_TESTIMONIALS = [
 
 export const HOME_FAQ = [
   {
-    q: 'What sectors does Evalrex Portfolio invest in?',
+    q: 'What sectors does ElitevestBull invest in?',
     a:
       COMPANY.legalName +
       ' facilitates client participation across crypto mining, agricultural extension, real estate, oil & gas, and gold. Each sector has structured plans with published terms.',
@@ -466,3 +466,4 @@ export const CONTACT_FAQ = [
     a: 'Yes. Select "Registration & compliance" as your topic, or visit our Security page for published materials.',
   },
 ];
+

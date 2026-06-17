@@ -1,4 +1,4 @@
-import { useState, useEffect } from 'react';
+﻿import { useState, useEffect } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import { DashboardLayout } from '../components/DashboardLayout';
 import { useAuth } from '../context/AuthContext';
@@ -409,7 +409,7 @@ const Settings = ({ theme, toggleTheme }) => {
           {/* ── Notifications Tab ── */}
           {tab === 'notifs' && (
             <motion.div initial={{opacity:0,x:8}} animate={{opacity:1,x:0}}>
-              <Section title="Email Notifications" subtitle="Choose which emails you want to receive from Evalrex Portfolio.">
+              <Section title="Email Notifications" subtitle="Choose which emails you want to receive from ElitevestBull.">
                 <Toggle label="All Email Notifications" desc="Master switch for all email communications." checked={notifs.email_notifications_enabled} onChange={v=>setNotifs({...notifs,email_notifications_enabled:v})}/>
                 <Toggle label="Deposit Updates"      desc="Receive emails when a deposit is processed."   checked={notifs.email_deposit_updates}        onChange={v=>setNotifs({...notifs,email_deposit_updates:v})}/>
                 <Toggle label="Withdrawal Updates"   desc="Receive emails when a withdrawal is made."     checked={notifs.email_withdrawal_updates}     onChange={v=>setNotifs({...notifs,email_withdrawal_updates:v})}/>
@@ -433,3 +433,4 @@ const Settings = ({ theme, toggleTheme }) => {
 };
 
 export default Settings;
+

@@ -1,17 +1,17 @@
-/** Site-wide SEO defaults and per-route metadata (public marketing pages). */
+﻿/** Site-wide SEO defaults and per-route metadata (public marketing pages). */
 
-export const SITE_URL = 'https://www.evalrexportfolio.com';
-export const SITE_NAME = 'Evalrex Portfolio';
+export const SITE_URL = 'https://www.ElitevestBull.com';
+export const SITE_NAME = 'ElitevestBull';
 export const SITE_LOCALE = 'en_NZ';
 
 export const DEFAULT_TITLE =
-  'Evalrex Portfolio | Crypto Mining, Agriculture & Real Estate Investment — New Zealand';
+  'ElitevestBull | Crypto Mining, Agriculture & Real Estate Investment — New Zealand';
 
 export const DEFAULT_DESCRIPTION =
-  'Evalrex Portfolio is a New Zealand–based investment platform for structured participation in crypto mining, agriculture, real estate, oil & gas, and gold. Published plan terms, secure client portal, and professional support.';
+  'ElitevestBull is a New Zealand–based investment platform for structured participation in crypto mining, agriculture, real estate, oil & gas, and gold. Published plan terms, secure client portal, and professional support.';
 
 export const DEFAULT_KEYWORDS = [
-  'Evalrex Portfolio',
+  'ElitevestBull',
   'New Zealand investment',
   'crypto mining investment',
   'agricultural extension investment',
@@ -44,73 +44,73 @@ export const ROUTE_SEO = {
     description: DEFAULT_DESCRIPTION,
   },
   '/plans': {
-    title: 'Investment Plans | Evalrex Portfolio',
+    title: 'Investment Plans | ElitevestBull',
     description:
       'Compare structured investment plans across crypto mining, agriculture, real estate, oil & gas, and gold with clear terms and transparent reporting.',
   },
   '/about': {
-    title: 'About Us | Evalrex Portfolio — New Zealand',
+    title: 'About Us | ElitevestBull — New Zealand',
     description:
-      'Learn about Evalrex Portfolio: New Zealand governance, five-sector focus including oil & gas and gold, and how we serve clients.',
+      'Learn about ElitevestBull: New Zealand governance, five-sector focus including oil & gas and gold, and how we serve clients.',
   },
   '/services': {
-    title: 'Services | Evalrex Portfolio',
+    title: 'Services | ElitevestBull',
     description:
       'Client onboarding, portfolio reporting, deposits and withdrawals, and support for investments in crypto mining, agriculture, and real estate development.',
   },
   '/security': {
-    title: 'Security & Compliance | Evalrex Portfolio',
+    title: 'Security & Compliance | ElitevestBull',
     description:
-      'How Evalrex Portfolio protects client accounts, documents corporate registration, and supports transparent compliance practices in New Zealand.',
+      'How ElitevestBull protects client accounts, documents corporate registration, and supports transparent compliance practices in New Zealand.',
   },
   '/contact': {
-    title: 'Contact | Evalrex Portfolio',
+    title: 'Contact | ElitevestBull',
     description:
-      'Contact Evalrex Portfolio in Auckland, New Zealand. Phone, email, and office hours for client and general enquiries.',
+      'Contact ElitevestBull in Auckland, New Zealand. Phone, email, and office hours for client and general enquiries.',
   },
   '/testimonials': {
-    title: 'Clients & Testimonials | Evalrex Portfolio',
+    title: 'Clients & Testimonials | ElitevestBull',
     description:
-      'Client perspectives, case studies, and service standards from Evalrex Portfolio. Transparent terms, professional support, and secure platform access.',
+      'Client perspectives, case studies, and service standards from ElitevestBull. Transparent terms, professional support, and secure platform access.',
   },
   '/privacy-policy': {
-    title: 'Privacy Policy | Evalrex Portfolio',
+    title: 'Privacy Policy | ElitevestBull',
     description:
-      'How Evalrex Portfolio collects, uses, and protects personal information under New Zealand privacy law.',
+      'How ElitevestBull collects, uses, and protects personal information under New Zealand privacy law.',
   },
   '/terms-of-service': {
-    title: 'Terms of Service | Evalrex Portfolio',
+    title: 'Terms of Service | ElitevestBull',
     description:
-      'Terms governing use of the Evalrex Portfolio website and client platform.',
+      'Terms governing use of the ElitevestBull website and client platform.',
   },
   '/risk-disclosure': {
-    title: 'Risk Disclosure | Evalrex Portfolio',
+    title: 'Risk Disclosure | ElitevestBull',
     description:
-      'Important risks associated with investing through Evalrex Portfolio. Read before allocating capital.',
+      'Important risks associated with investing through ElitevestBull. Read before allocating capital.',
   },
   '/login': {
-    title: 'Client Login | Evalrex Portfolio',
-    description: 'Sign in to your Evalrex Portfolio client account.',
+    title: 'Client Login | ElitevestBull',
+    description: 'Sign in to your ElitevestBull client account.',
     noindex: true,
   },
   '/register': {
-    title: 'Open Account | Evalrex Portfolio',
-    description: 'Register for an Evalrex Portfolio client account.',
+    title: 'Open Account | ElitevestBull',
+    description: 'Register for an ElitevestBull client account.',
     noindex: true,
   },
   '/verify-email': {
-    title: 'Verify Email | Evalrex Portfolio',
-    description: 'Confirm your email address for your Evalrex Portfolio account.',
+    title: 'Verify Email | ElitevestBull',
+    description: 'Confirm your email address for your ElitevestBull account.',
     noindex: true,
   },
   '/forgot-password': {
-    title: 'Forgot Password | Evalrex Portfolio',
-    description: 'Request a password reset link for your Evalrex Portfolio account.',
+    title: 'Forgot Password | ElitevestBull',
+    description: 'Request a password reset link for your ElitevestBull account.',
     noindex: true,
   },
   '/reset-password': {
-    title: 'Reset Password | Evalrex Portfolio',
-    description: 'Set a new password for your Evalrex Portfolio account.',
+    title: 'Reset Password | ElitevestBull',
+    description: 'Set a new password for your ElitevestBull account.',
     noindex: true,
   },
 };
@@ -129,3 +129,4 @@ export function getSeoForPath(pathname) {
     noindex,
   };
 }
+

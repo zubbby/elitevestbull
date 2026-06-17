@@ -1,4 +1,4 @@
-/** Round user-entered money to 2 decimals (avoids 499.98-style float drift). */
+﻿/** Round user-entered money to 2 decimals (avoids 499.98-style float drift). */
 export function roundMoneyInput(val) {
   const n = parseFloat(String(val).replace(/[^0-9.-]/g, ''));
   if (Number.isNaN(n)) return '';
@@ -10,7 +10,7 @@ export const fmt = (val) =>
 
 export const fmtMoney = fmt;
 
-export const PUBLIC_SITE_ORIGIN = 'https://evalrexportfolio.com';
+export const PUBLIC_SITE_ORIGIN = 'https://ElitevestBull.com';
 
 export function buildReferralRegisterUrl(referralCode) {
   const base = PUBLIC_SITE_ORIGIN + '/register';
@@ -43,3 +43,4 @@ export const isToday = (dateStr) => {
     d.getDate() === now.getDate()
   );
 };
+

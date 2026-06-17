@@ -1,4 +1,4 @@
-import { Link, useLocation } from 'react-router-dom';
+﻿import { Link, useLocation } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
 import { Sun, Moon, LogOut, Menu, X } from 'lucide-react';
 import { Icon } from '@iconify/react';
@@ -41,7 +41,7 @@ const Navbar = ({ theme, toggleTheme }) => {
     <div className="navbar-wrapper">
       <nav className={`navbar ${scrolled || isMenuOpen ? 'scrolled' : ''}`}>
         <div className="navbar-inner">
-          <a href="https://evalrexportfolio.com" className="navbar-brand">
+          <a href="https://ElitevestBull.com" className="navbar-brand">
             <Logo size={30} variant="full" />
           </a>
 
@@ -127,3 +127,4 @@ const Navbar = ({ theme, toggleTheme }) => {
 };
 
 export default Navbar;
+

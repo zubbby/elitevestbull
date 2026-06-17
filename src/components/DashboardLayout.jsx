@@ -1,4 +1,4 @@
-import { Link, useLocation } from 'react-router-dom';
+﻿import { Link, useLocation } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
 import { useState } from 'react';
 import {
@@ -57,7 +57,7 @@ const Sidebar = ({ isOpen, onClose }) => {
       <aside className={`dash-sidebar ${isOpen ? 'open' : ''}`}>
         {/* Brand */}
         <div className="dash-sidebar-brand">
-          <a href="https://evalrexportfolio.com" className="dash-sidebar-brand-link" style={{ display: 'flex', alignItems: 'center', textDecoration: 'none' }}>
+          <a href="https://ElitevestBull.com" className="dash-sidebar-brand-link" style={{ display: 'flex', alignItems: 'center', textDecoration: 'none' }}>
             <Logo size={28} variant="full" />
           </a>
           <button className="dash-sidebar-close" onClick={onClose}>
@@ -157,3 +157,4 @@ export const DashboardLayout = ({ children, title, theme, toggleTheme }) => {
     </div>
   );
 };
+

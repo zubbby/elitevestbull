@@ -1,5 +1,5 @@
-const SESSION_KEY = 'evalrex_visitor_session';
-const API_BASE = 'https://api.evalrexportfolio.com/api/tracking/beacon/';
+﻿const SESSION_KEY = 'elitevestbull_visitor_session';
+const API_BASE = 'https://api.ElitevestBull.com/api/tracking/beacon/';
 
 function getSessionKey() {
   let key = sessionStorage.getItem(SESSION_KEY);
@@ -65,3 +65,4 @@ export function initVisitorTracking() {
   window.addEventListener('pagehide', onLeave);
   return onLeave;
 }
+

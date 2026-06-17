@@ -118,7 +118,7 @@ const Marketing = () => {
         <div className="mkt-container">
           <ScrollReveal>
             <div className="mkt-section-header mkt-section-header--center">
-              <span className="mkt-eyebrow">Why Evalrex</span>
+              <span className="mkt-eyebrow">Why ElitevestBull</span>
               <h2 className="mkt-title">Built for investors who read the fine print</h2>
             </div>
           </ScrollReveal>
