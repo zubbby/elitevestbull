@@ -42,8 +42,8 @@ const SeoHead = () => {
     setMeta('name', 'keywords', DEFAULT_KEYWORDS);
     setMeta('name', 'robots', noindex ? 'noindex, nofollow' : 'index, follow, max-image-preview:large');
     setMeta('name', 'author', SITE_NAME);
-    setMeta('name', 'geo.region', 'NZ');
-    setMeta('name', 'geo.placename', 'Auckland');
+    setMeta('name', 'geo.region', 'NY');
+    setMeta('name', 'geo.placename', 'New York');
 
     setLink('canonical', canonical);
 

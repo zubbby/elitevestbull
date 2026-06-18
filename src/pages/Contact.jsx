@@ -39,7 +39,7 @@ const Contact = () => {
       setStatus({
         type: 'success',
         message:
-          'Your message has been received. We will respond during New Zealand business hours.',
+          'Your message has been received. We will respond during New York business hours.',
       });
       setFormData({ name: '', email: '', subject: '', message: '' });
       setTimeout(() => setStatus({ type: '', message: '' }), 8000);

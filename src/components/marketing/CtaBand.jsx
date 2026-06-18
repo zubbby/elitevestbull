@@ -6,7 +6,7 @@ import { easeOut } from '../../lib/motion';
 import { INVESTMENT_SECTORS } from '../../content/company';
 
 const TRUST_BADGES = [
-  { label: 'New Zealand registered', icon: 'mdi:map-marker-check' },
+  { label: 'New York registered', icon: 'mdi:map-marker-check' },
   { label: 'Published risk disclosure', icon: 'mdi:file-document-check-outline' },
   { label: 'Secure client portal', icon: 'mdi:shield-lock-outline' },
   { label: 'TLS encrypted', icon: 'mdi:lock-check' },

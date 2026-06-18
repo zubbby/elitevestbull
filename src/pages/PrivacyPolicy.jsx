@@ -51,10 +51,10 @@ const PrivacyPolicy = () => {
             </div>
 
             <div>
-              <h2 className="mkt-title" style={{ fontSize: '1.5rem', marginBottom: '1rem' }}>5. New Zealand privacy rights</h2>
+              <h2 className="mkt-title" style={{ fontSize: '1.5rem', marginBottom: '1rem' }}>5. New York privacy rights</h2>
               <p className="text-secondary" style={{ lineHeight: 1.7 }}>
                 You may request access to or correction of personal information we hold about you,
-                subject to applicable exceptions under the Privacy Act 2020 (New Zealand). Contact{' '}
+                subject to applicable exceptions under the Privacy Laws (New York). Contact{' '}
                 <a href={`mailto:${COMPANY.email.privacy}`} style={{ color: 'var(--mkt-accent)' }}>
                   {COMPANY.email.privacy}
                 </a>

@@ -2,24 +2,24 @@
 
 export const SITE_URL = 'https://www.ElitevestBull.com';
 export const SITE_NAME = 'ElitevestBull';
-export const SITE_LOCALE = 'en_NZ';
+export const SITE_LOCALE = 'en_US';
 
 export const DEFAULT_TITLE =
-  'ElitevestBull | Crypto Mining, Agriculture & Real Estate Investment — New Zealand';
+  'ElitevestBull | Crypto Mining, Agriculture & Real Estate Investment — New York';
 
 export const DEFAULT_DESCRIPTION =
-  'ElitevestBull is a New Zealand–based investment platform for structured participation in crypto mining, agriculture, real estate, oil & gas, and gold. Published plan terms, secure client portal, and professional support.';
+  'ElitevestBull is a New York–based investment platform for structured participation in crypto mining, agriculture, real estate, oil & gas, and gold. Published plan terms, secure client portal, and professional support.';
 
 export const DEFAULT_KEYWORDS = [
   'ElitevestBull',
-  'New Zealand investment',
+  'New York investment',
   'crypto mining investment',
   'agricultural extension investment',
   'real estate development investment',
   'oil and gas investment',
   'gold investment platform',
   'structured investment plans',
-  'NZ investment platform',
+  'US investment platform',
 ].join(', ');
 
 export const OG_IMAGE = `${SITE_URL}/logo.png`;
@@ -49,9 +49,9 @@ export const ROUTE_SEO = {
       'Compare structured investment plans across crypto mining, agriculture, real estate, oil & gas, and gold with clear terms and transparent reporting.',
   },
   '/about': {
-    title: 'About Us | ElitevestBull — New Zealand',
+    title: 'About Us | ElitevestBull — New York',
     description:
-      'Learn about ElitevestBull: New Zealand governance, five-sector focus including oil & gas and gold, and how we serve clients.',
+      'Learn about ElitevestBull: New York governance, five-sector focus including oil & gas and gold, and how we serve clients.',
   },
   '/services': {
     title: 'Services | ElitevestBull',
@@ -61,12 +61,12 @@ export const ROUTE_SEO = {
   '/security': {
     title: 'Security & Compliance | ElitevestBull',
     description:
-      'How ElitevestBull protects client accounts, documents corporate registration, and supports transparent compliance practices in New Zealand.',
+      'How ElitevestBull protects client accounts, documents corporate registration, and supports transparent compliance practices in New York.',
   },
   '/contact': {
     title: 'Contact | ElitevestBull',
     description:
-      'Contact ElitevestBull in Auckland, New Zealand. Phone, email, and office hours for client and general enquiries.',
+      'Contact ElitevestBull in New York. Phone, email, and office hours for client and general enquiries.',
   },
   '/testimonials': {
     title: 'Clients & Testimonials | ElitevestBull',
@@ -76,7 +76,7 @@ export const ROUTE_SEO = {
   '/privacy-policy': {
     title: 'Privacy Policy | ElitevestBull',
     description:
-      'How ElitevestBull collects, uses, and protects personal information under New Zealand privacy law.',
+      'How ElitevestBull collects, uses, and protects personal information under New York privacy law.',
   },
   '/terms-of-service': {
     title: 'Terms of Service | ElitevestBull',

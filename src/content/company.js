@@ -1,6 +1,6 @@
 ﻿/**
  * Verifiable company details only. Replace bracketed placeholders with
- * information from your New Zealand registration and compliance records.
+ * information from your New York registration and compliance records.
  */
 
 export const SECTOR_COUNT = 5;
@@ -61,22 +61,22 @@ export const INVESTMENT_SECTORS = [
 export const COMPANY = {
   legalName: 'ElitevestBull',
   tradingName: 'ElitevestBull',
-  jurisdiction: 'New Zealand',
+  jurisdiction: 'New York',
   jurisdictionLong:
-    'ElitevestBull operates from New Zealand and serves clients in accordance with applicable New Zealand law.',
+    'ElitevestBull operates from New York and serves clients in accordance with applicable New York law.',
   focusStatement:
     'ElitevestBull facilitates client investment across crypto mining, agricultural extension, real estate development, oil & gas, and gold.',
   sectorNames:
     'Crypto Mining · Agricultural Extension · Real Estate · Oil & Gas · Gold',
   heroEyebrow:
-    'New Zealand · crypto · agriculture · real estate · oil & gas · gold',
+    'New York · crypto · agriculture · real estate · oil & gas · gold',
 
-  registeredOffice: '12 Val Street\nPonsonby\nAuckland 1011\nNew Zealand',
-  postalAddress: '12 Val Street\nPonsonby\nAuckland 1011\nNew Zealand',
-  addressDisplay: '12 Val Street, Ponsonby, Auckland 1011, New Zealand',
+  registeredOffice: '364 5th Ave\nNew York\nNY 10005\nUS',
+  postalAddress: '364 5th Ave\nNew York\nNY 10005\nUS',
+  addressDisplay: '364 5th Ave, New York, NY 10005',
 
-  phone: '+64217354964',
-  phoneDisplay: '+64 21 735 4964',
+  phone: '+1 (954) 729-7737',
+  phoneDisplay: '+1 (954) 729-7737',
 
   email: {
     general: 'info@ElitevestBull.com',
@@ -85,8 +85,8 @@ export const COMPANY = {
     legal: 'legal@ElitevestBull.com',
   },
 
-  businessHours: 'Monday–Friday, 9:00am–5:00pm (NZST/NZDT)',
-  supportNote: 'Client support is available during New Zealand business hours unless otherwise advised.',
+  businessHours: 'Monday–Friday, 9:00am–5:00pm (EST/EDT)',
+  supportNote: 'Client support is available during New York business hours unless otherwise advised.',
 
   documents: {
     certificateOfRegistration: '/documents/certificate-of-registration.pdf',
@@ -98,9 +98,9 @@ export const COMPANY = {
 
 export const LEGAL_FOOTER = {
   copyright: (year) =>
-    `© ${year} ${COMPANY.legalName}. All rights reserved. Incorporated in New Zealand.`,
+    `© ${year} ${COMPANY.legalName}. All rights reserved. Incorporated in New York.`,
   shortDisclaimer:
-    'Published plan terms and guaranteed daily returns are applied per your active programme. Professional client services during New Zealand business hours.',
+    'Published plan terms and guaranteed daily returns are applied per your active programme. Professional client services during New York business hours.',
 };
 
 function imgUrl(id, w) {
@@ -158,7 +158,7 @@ export const MARKETING_IMAGES = {
 };
 
 export const TRUST_BADGES = [
-  'New Zealand registered',
+  'New York registered',
   'Guaranteed daily returns',
   'Secure client portal',
   'TLS encrypted',
@@ -215,7 +215,7 @@ export const WHY_CHOOSE = [
   },
   {
     title: 'Professional client services',
-    desc: 'Dedicated support during New Zealand business hours for onboarding, documentation, and account questions.',
+    desc: 'Dedicated support during New York business hours for onboarding, documentation, and account questions.',
   },
 ];
 
@@ -234,7 +234,7 @@ export const HOME_TESTIMONIALS = [
   },
   {
     quote:
-      'Support answered specific questions about plan terms during NZ business hours. No vague promises—just clear information.',
+      'Support answered specific questions about plan terms during New York business hours. No vague promises—just clear information.',
     author: 'David K.',
     role: 'Self-directed investor · Sydney',
   },
@@ -302,7 +302,7 @@ export const SERVICES_LIST = [
     title: 'Financial planning support',
     summary:
       'Client services help you understand plan mechanics, lock-in periods, and documentation before you allocate capital.',
-    benefits: ['NZ business-hours support', 'Plain-language explanations', 'Onboarding assistance'],
+    benefits: ['New York business-hours support', 'Plain-language explanations', 'Onboarding assistance'],
   },
   {
     key: 'asset-management',
@@ -353,12 +353,12 @@ export const SERVICES_LIST = [
 export const ABOUT_VALUES = [
   { title: 'Transparency', desc: 'Terms, documents, and platform rules published for client review—not buried in fine print.' },
   { title: 'Discipline', desc: 'Structured plans and documented processes reduce ad-hoc decision-making.' },
-  { title: 'Accountability', desc: 'New Zealand registration, verifiable corporate materials, and responsive client services.' },
+  { title: 'Accountability', desc: 'New York registration, verifiable corporate materials, and responsive client services.' },
   { title: 'Long-term alignment', desc: 'Relationships built on clarity and reporting quality, not hype.' },
 ];
 
 export const ABOUT_MILESTONES = [
-  { year: 'Foundation', title: 'New Zealand incorporation', desc: 'Established with registered office in Auckland and sector-focused mandate.' },
+  { year: 'Foundation', title: 'New York incorporation', desc: 'Established with registered office in New York and sector-focused mandate.' },
   { year: 'Platform', title: 'Client portal launch', desc: 'Secure dashboard for balances, plans, deposits, withdrawals, and activity history.' },
   { year: 'Sectors', title: 'Five-sector model', desc: 'Structured programmes across crypto mining, agriculture, real estate, oil & gas, and gold.' },
   { year: 'Today', title: 'Ongoing compliance', desc: 'Published registration, risk, and privacy materials with continuous platform improvements.' },
@@ -368,7 +368,7 @@ export const ABOUT_TEAM = [
   { name: 'Leadership', role: 'Executive oversight', desc: 'Strategic direction, governance, and client alignment across all sectors.' },
   { name: 'Research', role: 'Sector analysis', desc: 'Due diligence on mining, agricultural, and real estate opportunities before programme inclusion.' },
   { name: 'Operations', role: 'Platform & treasury', desc: 'Deposit and withdrawal workflows, plan activation, and system reliability.' },
-  { name: 'Client services', role: 'Investor relations', desc: 'Onboarding, documentation requests, and support during NZ business hours.' },
+  { name: 'Client services', role: 'Investor relations', desc: 'Onboarding, documentation requests, and support during NY business hours.' },
 ];
 
 export const SECURITY_LAYERS = [
@@ -377,12 +377,12 @@ export const SECURITY_LAYERS = [
   { title: 'Account verification', desc: 'Identity checks per published policies before full platform access is granted.' },
   { title: 'Operational controls', desc: 'Deposits, withdrawals, and sensitive changes subject to internal review.' },
   { title: 'Infrastructure monitoring', desc: 'Hosted environment with patching, logging, and incident response procedures.' },
-  { title: 'Privacy by design', desc: 'Published Privacy Policy aligned with New Zealand privacy expectations.' },
+  { title: 'Privacy by design', desc: 'Published Privacy Policy aligned with New York privacy expectations.' },
 ];
 
 export const CLIENT_STATS = [
   { label: 'Core sectors', value: String(SECTOR_COUNT) },
-  { label: 'Support hours', value: 'NZ business days' },
+  { label: 'Support hours', value: 'New York business days' },
   { label: 'Portal access', value: 'Always on' },
 ];
 
@@ -419,7 +419,7 @@ export const CLIENT_TESTIMONIALS = [
   },
   {
     quote:
-      'The dashboard gives a straightforward view of balances and activity. Support responses during NZ hours have been professional.',
+      'The dashboard gives a straightforward view of balances and activity. Support responses during New York business hours have been professional.',
     author: 'Sarah L.',
     role: 'Business owner',
   },

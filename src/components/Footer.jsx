@@ -56,7 +56,7 @@ const Footer = () => {
           </div>
 
           <div className="footer-tile contact-tile">
-            <h4 className="tile-label">New Zealand office</h4>
+            <h4 className="tile-label">New York office</h4>
             <div className="contact-details">
               <div className="contact-item">
                 <MapPin size={15} style={{ color: 'var(--accent-color)', flexShrink: 0 }} />

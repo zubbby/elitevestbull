@@ -53,7 +53,7 @@ const TermsOfService = () => {
             <div>
               <h2 className="mkt-title" style={{ fontSize: '1.5rem', marginBottom: '1rem' }}>5. Limitation of liability</h2>
               <p className="text-secondary" style={{ lineHeight: 1.7 }}>
-                To the fullest extent permitted by New Zealand law, {COMPANY.legalName} is not liable
+                To the fullest extent permitted by New York law, {COMPANY.legalName} is not liable
                 for indirect or consequential loss arising from platform use, market movements, or
                 third-party service failures.
               </p>
@@ -62,8 +62,8 @@ const TermsOfService = () => {
             <div>
               <h2 className="mkt-title" style={{ fontSize: '1.5rem', marginBottom: '1rem' }}>6. Governing law</h2>
               <p className="text-secondary" style={{ lineHeight: 1.7 }}>
-                These terms are governed by the laws of New Zealand. Disputes are subject to the
-                exclusive jurisdiction of New Zealand courts unless mandatory consumer law provides
+                These terms are governed by the laws of New York. Disputes are subject to the
+                exclusive jurisdiction of New York courts unless mandatory consumer law provides
                 otherwise.
               </p>
             </div>

@@ -77,8 +77,8 @@ const ComplianceDocuments = ({ showIntro = true, className = '' }) => (
       <div className="compliance-documents-grid">
         <DocumentCard
           eyebrow="Certificate of Registration"
-          title="New Zealand company registration"
-          description="This certificate confirms that ElitevestBull is registered with the New Zealand Companies Office. It establishes our legal entity, registered name, and incorporation details—foundational evidence that we operate as a formally constituted business under New Zealand law."
+          title="New York company registration"
+          description="This certificate confirms that ElitevestBull is registered with the New York Department of State. It establishes our legal entity, registered name, and incorporation details—foundational evidence that we operate as a formally constituted business under New York law."
           previewSrc={COMPANY.documents.certificatePreview}
           documentHref={COMPANY.documents.certificateOfRegistration}
           viewLabel="View Certificate"
