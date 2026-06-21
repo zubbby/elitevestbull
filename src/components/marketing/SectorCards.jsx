@@ -12,7 +12,20 @@ const SectorCards = ({ showLink = true, variant = 'bento' }) => (
         style={{ '--sector-accent': sector.accent }}
       >
         <div className="mkt-sector-card__media">
-          <img src={sector.image} alt={sector.title} loading="lazy" width={900} height={520} />
+          {sector.video ? (
+            <video
+              src={sector.video}
+              alt={sector.title}
+              autoPlay
+              loop
+              muted
+              width={900}
+              height={520}
+              style={{ width: '100%', height: '100%', objectFit: 'cover' }}
+            />
+          ) : (
+            <img src={sector.image} alt={sector.title} loading="lazy" width={900} height={520} />
+          )}
           <div className="mkt-sector-card__overlay" aria-hidden="true" />
           <div className="mkt-sector-card__icon-ring">
             <Icon icon={sector.icon} width={index === 0 ? 36 : 28} height={index === 0 ? 36 : 28} />

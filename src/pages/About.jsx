@@ -2,7 +2,6 @@ import { Link } from 'react-router-dom';
 import { Target, Users, Globe2, Activity, Lock, ChevronRight, Eye } from 'lucide-react';
 import { MarketingHero } from '../components/marketing/PageHero';
 import SectorCards from '../components/marketing/SectorCards';
-import ComplianceDocuments from '../components/ComplianceDocuments';
 import CtaBand, { ScrollReveal, StatsBand, SectorIconRail } from '../components/marketing/CtaBand';
 import { COMPANY } from '../content/company';
 import { ABOUT_VALUES, ABOUT_MILESTONES, ABOUT_TEAM, PLATFORM_STATS } from '../content/company';
@@ -251,8 +250,6 @@ const About = () => (
         </div>
       </div>
     </section>
-
-    <ComplianceDocuments showIntro={false} className="mkt-section mkt-section--alt" />
 
     <CtaBand
       title="Discuss your requirements"

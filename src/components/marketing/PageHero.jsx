@@ -29,9 +29,10 @@ export function MarketingHero({
             </p>
           ) : null}
           {eyebrow ? (
-            <span className="mkt-eyebrow" style={{ color: 'var(--mkt-gold)' }}>
-              {eyebrow}
-            </span>
+            <div className="mkt-badge" style={{ marginBottom: '1.25rem' }}>
+              <span className="mkt-badge__dot" aria-hidden="true" />
+              <span>{eyebrow}</span>
+            </div>
           ) : null}
           <h1 className="mkt-image-hero__title">{title}</h1>
           {subtitle ? <p className="mkt-image-hero__subtitle">{subtitle}</p> : null}

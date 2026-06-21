@@ -1,7 +1,6 @@
 import { ShieldCheck, Lock, Server, Key, FileSearch, UserCheck, Fingerprint } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { MarketingHero } from '../components/marketing/PageHero';
-import ComplianceDocuments from '../components/ComplianceDocuments';
 import CtaBand, { ScrollReveal, TrustStrip } from '../components/marketing/CtaBand';
 import { COMPANY } from '../content/company';
 import { SECURITY_LAYERS } from '../content/company';
@@ -156,8 +155,6 @@ const Security = () => (
         </ScrollReveal>
       </div>
     </section>
-
-    <ComplianceDocuments className="mkt-section mkt-section--alt" />
 
     <CtaBand
       title="Questions about compliance?"

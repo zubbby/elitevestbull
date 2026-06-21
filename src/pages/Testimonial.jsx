@@ -45,7 +45,7 @@ const Testimonials = () => (
               <h2 className="mkt-title">Relationships built on clarity</h2>
               <p className="mkt-lead">
                 Clients cite transparent terms, accessible documentation, and professional support.
-                Plan terms and guaranteed return rates are published on our Plans page.
+                Plan terms and guaranteed benefits are published on our Plans page.
               </p>
               <p className="text-secondary text-sm" style={{ marginTop: '1rem' }}>
                 Testimonials reflect individual experiences. Read our{' '}
@@ -108,7 +108,7 @@ const Testimonials = () => (
         <div className="mkt-grid-3" style={{ marginTop: '2.5rem' }}>
           {CLIENT_TESTIMONIALS.map((t, i) => (
             <ScrollReveal key={t.author} delay={i * 0.05}>
-              <article className="mkt-testimonial">
+              <article className="mkt-testimonial mkt-testimonial--premium">
                 <Quote size={20} style={{ color: 'var(--mkt-gold)', marginBottom: '1rem', opacity: 0.85 }} aria-hidden="true" />
                 <p className="mkt-testimonial__quote">&ldquo;{t.quote}&rdquo;</p>
                 <div className="mkt-testimonial__author">

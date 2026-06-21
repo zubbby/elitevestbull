@@ -10,7 +10,7 @@ const HomeHero = () => (
           {COMPANY.jurisdiction} · {COMPANY.sectorNames}
         </span>
         <h1 className="mkt-hero__title">
-          Invest your crypto with higher returns
+          Invest in forex with higher returns
         </h1>
         <p className="mkt-hero__subtitle">
           {COMPANY.focusStatement} Access published plans, transparent reporting, and professional

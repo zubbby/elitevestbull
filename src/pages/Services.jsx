@@ -14,19 +14,19 @@ const SERVICE_ICONIFY = {
   'wealth-growth': 'mdi:sprout-outline',
   'risk-management': 'mdi:shield-alert-outline',
   'oil-gas-programmes': 'mdi:oil',
-  'gold-programmes': 'mdi:gold',
+  'private-equity-programmes': 'mdi:chart-line',
 };
 
 const SERVICE_IMAGES = [
-  MARKETING_IMAGES.services.consulting,
-  MARKETING_IMAGES.services.analytics,
-  MARKETING_IMAGES.services.wealth,
-  MARKETING_IMAGES.services.consulting,
-  MARKETING_IMAGES.services.analytics,
-  MARKETING_IMAGES.services.wealth,
-  MARKETING_IMAGES.services.consulting,
-  MARKETING_IMAGES.services.oil,
-  MARKETING_IMAGES.services.gold,
+  MARKETING_IMAGES.services.consulting,      // 0: investment-management
+  MARKETING_IMAGES.services.analytics,       // 1: portfolio-strategy
+  MARKETING_IMAGES.services.planning,        // 2: financial-planning (NEW)
+  MARKETING_IMAGES.services.consulting,      // 3: asset-management
+  MARKETING_IMAGES.services.analytics,       // 4: market-analytics
+  MARKETING_IMAGES.services.wealth,          // 5: wealth-growth
+  MARKETING_IMAGES.services.consulting,      // 6: risk-management
+  MARKETING_IMAGES.services.oil,             // 7: oil-gas-programmes
+  MARKETING_IMAGES.services.consulting,      // 8: private-equity-programmes
 ];
 
 const Services = () => (
@@ -53,7 +53,7 @@ const Services = () => (
             <span className="mkt-eyebrow">Core sectors</span>
             <h2 className="mkt-title">Where we invest on your behalf</h2>
             <p className="mkt-lead" style={{ margin: '0 auto' }}>
-              Five curated sectors—including oil & gas and gold—each backed by structured programmes, transparent risk management,
+              Five curated sectors—including oil & gas and private equity—each backed by structured programmes, transparent risk management,
               and rigorous compliance standards.
             </p>
           </div>
@@ -148,7 +148,7 @@ const Services = () => (
 
     <CtaBand
       title="Ready to participate?"
-      description="Open an account to access plans linked to crypto mining, agriculture, real estate, oil & gas, and gold."
+      description="Open an account to access plans linked to forex trading, agriculture, real estate, oil & gas, and private equity."
       primaryLabel="Get started"
       primaryTo="/register"
       secondaryLabel="Contact us"

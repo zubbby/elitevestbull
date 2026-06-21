@@ -19,7 +19,6 @@ import CtaBand, {
   TrustStrip,
   SectorIconRail,
 } from '../components/marketing/CtaBand';
-import ComplianceDocuments from '../components/ComplianceDocuments';
 import { COMPANY, SECTOR_COUNT } from '../content/company';
 import {
   PLATFORM_STATS,
@@ -259,7 +258,7 @@ const Marketing = () => {
           <div className="mkt-grid-3" style={{ marginTop: '2.5rem' }}>
             {HOME_TESTIMONIALS.map((t, i) => (
               <ScrollReveal key={t.author} delay={i * 0.06}>
-                <article className="mkt-testimonial">
+                <article className="mkt-testimonial mkt-testimonial--premium">
                   <p className="mkt-testimonial__quote">&ldquo;{t.quote}&rdquo;</p>
                   <div className="mkt-testimonial__author">
                     <div className="mkt-testimonial__avatar">
@@ -282,8 +281,6 @@ const Marketing = () => {
         </div>
       </section>
 
-      <ComplianceDocuments className="mkt-section mkt-section--alt" />
-
       <FaqSection
         items={HOME_FAQ}
         lead="Straight answers about how we operate—before you open an account."
@@ -291,7 +288,7 @@ const Marketing = () => {
 
       <CtaBand
         title="Start with clarity, not guesswork"
-        description="Speak with our team about plans across crypto mining, agriculture, real estate, oil & gas, and gold."
+        description="Speak with our team about plans across forex trading, agriculture, real estate, oil & gas, and private equity."
         primaryLabel="Contact client services"
         primaryTo="/contact"
         secondaryLabel="View all plans"

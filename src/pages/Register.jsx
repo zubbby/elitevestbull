@@ -1,9 +1,8 @@
 import { useState, useEffect } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import api from '../api/axios';
-import { AlertCircle, Eye, EyeOff, Mail } from 'lucide-react';
-import { motion } from 'framer-motion';
-import Logo from '../components/Logo';
+import { AlertCircle, Eye, EyeOff, Mail, ArrowRight } from 'lucide-react';
+import { AuthLayout } from '../components/auth/AuthLayout';
 
 const Register = () => {
   const [step, setStep] = useState('form');
@@ -88,30 +87,19 @@ const Register = () => {
 
   if (step === 'verify') {
     return (
-      <div
-        style={{
-          display: 'flex',
-          alignItems: 'center',
-          justifyContent: 'center',
-          minHeight: '100vh',
-          padding: '2rem 1.5rem',
-          background: 'var(--bg-color)',
-        }}
+      <AuthLayout
+        title="Verify your email"
+        subtitle="Your account is not active until you confirm your address."
+        footer={
+          <div style={{ marginTop: '2rem', textAlign: 'center', fontSize: '0.85rem', color: 'var(--text-secondary)' }}>
+            Already verified?{' '}
+            <Link to="/login" style={{ color: 'var(--mkt-accent)', fontWeight: 600 }}>
+              Sign in
+            </Link>
+          </div>
+        }
       >
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          style={{
-            width: '100%',
-            maxWidth: 440,
-            background: 'var(--surface-color)',
-            border: '1px solid var(--border-color)',
-            borderRadius: 20,
-            padding: '2.5rem',
-            textAlign: 'center',
-            boxShadow: 'var(--shadow-lg)',
-          }}
-        >
+        <div style={{ textAlign: 'center' }}>
           <div
             style={{
               width: 56,
@@ -121,29 +109,25 @@ const Register = () => {
               display: 'flex',
               alignItems: 'center',
               justifyContent: 'center',
-              background: 'rgba(37,99,235,0.1)',
-              color: 'var(--accent-color)',
+              background: 'var(--mkt-accent-soft)',
+              color: 'var(--mkt-accent)',
             }}
           >
             <Mail size={28} />
           </div>
-          <h2 style={{ fontSize: '1.5rem', fontWeight: 700, marginBottom: '0.5rem' }}>
-            Verify your email
-          </h2>
           <p style={{ fontSize: '0.9rem', color: 'var(--text-secondary)', marginBottom: '1rem' }}>
             We sent a verification link to{' '}
             <strong style={{ color: 'var(--text-primary)' }}>{pendingEmail}</strong>.
-            Click the link in that email to create your account.
           </p>
           <p style={{ fontSize: '0.85rem', color: 'var(--text-muted)', marginBottom: '1.5rem' }}>
-            Your account is not active until you verify. Check spam if you do not see the message.
+            Check spam if you do not see the message.
           </p>
           {resendMsg && (
             <p
               style={{
                 fontSize: '0.85rem',
                 marginBottom: '1rem',
-                color: resendMsg.includes('sent') ? '#059669' : 'var(--danger-color)',
+                color: resendMsg.includes('sent') ? 'var(--success-color)' : 'var(--danger-color)',
               }}
             >
               {resendMsg}
@@ -153,16 +137,8 @@ const Register = () => {
             type="button"
             onClick={handleResend}
             disabled={resending}
-            style={{
-              width: '100%',
-              padding: '0.85rem',
-              borderRadius: 12,
-              border: '1px solid var(--border-color)',
-              background: 'transparent',
-              fontWeight: 600,
-              cursor: resending ? 'not-allowed' : 'pointer',
-              marginBottom: '0.75rem',
-            }}
+            className="mkt-btn mkt-btn--outline w-full"
+            style={{ width: '100%', marginBottom: '0.75rem' }}
           >
             {resending ? 'Sending…' : 'Resend verification email'}
           </button>
@@ -172,7 +148,6 @@ const Register = () => {
             style={{
               width: '100%',
               padding: '0.75rem',
-              borderRadius: 12,
               border: 'none',
               background: 'transparent',
               color: 'var(--text-secondary)',
@@ -182,67 +157,24 @@ const Register = () => {
           >
             Use a different email
           </button>
-          <div style={{ marginTop: '1.5rem', fontSize: '0.85rem', color: 'var(--text-secondary)' }}>
-            Already verified?{' '}
-            <Link to="/login" style={{ color: 'var(--accent-color)', fontWeight: 600 }}>
-              Sign in
-            </Link>
-          </div>
-        </motion.div>
-      </div>
+        </div>
+      </AuthLayout>
     );
   }
 
   return (
-    <div
-      style={{
-        display: 'flex',
-        alignItems: 'center',
-        justifyContent: 'center',
-        minHeight: '100vh',
-        padding: '2rem 1.5rem',
-        background: 'var(--bg-color)',
-      }}
-    >
-      <motion.div
-        initial={{ opacity: 0, y: 20 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.4, ease: [0.16, 1, 0.3, 1] }}
-        style={{
-          width: '100%',
-          maxWidth: 440,
-          position: 'relative',
-          background: 'var(--surface-color)',
-          border: '1px solid var(--border-color)',
-          borderRadius: 20,
-          padding: '2.5rem',
-          overflow: 'hidden',
-          boxShadow: 'var(--shadow-lg)',
-        }}
-      >
-        <div
-          style={{
-            position: 'absolute',
-            top: 0,
-            left: 0,
-            right: 0,
-            height: 3,
-            background: 'linear-gradient(90deg, #2563eb, #7c3aed)',
-          }}
-        />
-
-        <div style={{ textAlign: 'center', marginBottom: '2rem' }}>
-          <Link to="/" style={{ display: 'inline-flex', justifyContent: 'center', marginBottom: '1.5rem' }}>
-            <Logo size={36} variant="icon" />
+    <AuthLayout
+      title="Create your account"
+      subtitle="Step 1: enter your details — we will email you a verification link"
+      footer={
+        <div style={{ marginTop: '2rem', textAlign: 'center', fontSize: '0.85rem', color: 'var(--text-secondary)' }}>
+          Already have an account?{' '}
+          <Link to="/login" style={{ color: 'var(--mkt-accent)', fontWeight: 600 }}>
+            Sign in
           </Link>
-          <h2 style={{ fontSize: '1.65rem', fontWeight: 700, letterSpacing: '-0.03em', marginBottom: '0.5rem' }}>
-            Create your account
-          </h2>
-          <p style={{ fontSize: '0.88rem', color: 'var(--text-secondary)' }}>
-            Step 1: enter your details — we will email you a verification link
-          </p>
         </div>
-
+      }
+    >
         {error && (
           <div
             style={{
@@ -364,31 +296,15 @@ const Register = () => {
           <button
             type="submit"
             disabled={isLoading}
-            style={{
-              width: '100%',
-              padding: '0.85rem',
-              borderRadius: 12,
-              border: 'none',
-              background: 'var(--accent-color)',
-              color: '#fff',
-              fontWeight: 700,
-              fontSize: '0.9rem',
-              cursor: isLoading ? 'not-allowed' : 'pointer',
-              opacity: isLoading ? 0.7 : 1,
-            }}
+            className="mkt-btn mkt-btn--primary w-full"
+            style={{ width: '100%' }}
           >
-            {isLoading ? 'Sending verification…' : 'Continue — verify email'}
+            {isLoading ? 'Sending verification…' : (
+              <>Continue — verify email <ArrowRight size={18} /></>
+            )}
           </button>
         </form>
-
-        <div style={{ marginTop: '2rem', textAlign: 'center', fontSize: '0.85rem', color: 'var(--text-secondary)' }}>
-          Already have an account?{' '}
-          <Link to="/login" style={{ color: 'var(--accent-color)', fontWeight: 600 }}>
-            Sign in
-          </Link>
-        </div>
-      </motion.div>
-    </div>
+    </AuthLayout>
   );
 };
 

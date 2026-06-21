@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { Mail, Phone, MapPin, Send, Clock, ShieldCheck, MessageCircle, Loader2 } from 'lucide-react';
+import { Mail, Phone, MapPin, Send, Clock, ShieldCheck, MessageCircle, Loader2, ArrowRight } from 'lucide-react';
 import { MarketingHero } from '../components/marketing/PageHero';
 import { ScrollReveal, FaqSection } from '../components/marketing/CtaBand';
 import { COMPANY } from '../content/company';
@@ -149,7 +149,7 @@ const Contact = () => {
             </ScrollReveal>
 
             <ScrollReveal delay={0.08}>
-              <div className="mkt-card mkt-glass mkt-form">
+              <div className="mkt-card mkt-glass mkt-form mkt-form-premium">
                 <h2 className="mkt-title" style={{ fontSize: '1.35rem', marginBottom: '0.5rem' }}>
                   Enquiry form
                 </h2>
@@ -234,7 +234,8 @@ const Contact = () => {
                   </div>
                   <button
                     type="submit"
-                    className="mkt-btn mkt-btn--primary w-full"
+                    className="mkt-btn mkt-btn--primary"
+                    style={{ width: '100%', marginTop: '0.5rem' }}
                     disabled={submitting}
                   >
                     {submitting ? (
@@ -243,7 +244,7 @@ const Contact = () => {
                       </>
                     ) : (
                       <>
-                        Submit enquiry <Send size={18} aria-hidden="true" />
+                        Submit enquiry <ArrowRight size={18} aria-hidden="true" />
                       </>
                     )}
                   </button>

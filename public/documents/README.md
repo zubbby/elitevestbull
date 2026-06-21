@@ -2,8 +2,7 @@
 
 Upload your official PDFs here:
 
-- `certificate-of-registration.pdf` — New York Companies Office certificate
 - `compliance-verification.pdf` — compliance / verification pack
-- Optional preview images: `certificate-of-registration-preview.jpg`, `compliance-verification-preview.jpg`
+- Optional preview image: `compliance-verification-preview.jpg`
 
 Paths are referenced from `frontend/src/content/company.js`.

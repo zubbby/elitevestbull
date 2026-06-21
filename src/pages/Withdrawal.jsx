@@ -12,7 +12,7 @@ import { fmt, roundMoneyInput } from '../lib/format';
 
 const WITHDRAWAL_METHODS = [
   { value: 'bank_transfer', label: 'Bank transfer' },
-  { value: 'crypto', label: 'Cryptocurrency' },
+  { value: 'crypto', label: 'Digital Wallets' },
   { value: 'other', label: 'Other (contact you for details)' },
 ];
 

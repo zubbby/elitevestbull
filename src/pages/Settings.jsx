@@ -351,8 +351,8 @@ const Settings = ({ theme, toggleTheme }) => {
               </Section>
 
               <Section
-                title="Cryptocurrency payouts"
-                subtitle="Used when you choose crypto withdrawal. Double-check the address — transfers cannot be reversed."
+                title="Digital Wallet Payouts"
+                subtitle="Used when you choose digital wallet withdrawal. Double-check the address — transfers cannot be reversed."
               >
                 <Field label="Wallet type / network">
                   <Input icon={<Bitcoin size={16}/>} value={payout.crypto_wallet_type} onChange={e=>setPayout({...payout,crypto_wallet_type:e.target.value})} placeholder="e.g. USDT-TRC20, BTC Native" />

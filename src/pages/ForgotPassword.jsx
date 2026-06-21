@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { CheckCircle } from 'lucide-react';
+import { CheckCircle, ArrowRight } from 'lucide-react';
 import { AuthLayout } from '../components/auth/AuthLayout';
 import { Field, Input, Button, AlertBanner } from '../components/ui';
 import api from '../api/axios';
@@ -63,8 +63,8 @@ const ForgotPassword = () => {
             disabled={!!success}
           />
         </Field>
-        <Button type="submit" variant="accent" fullWidth loading={isLoading} disabled={!!success}>
-          Send reset link
+        <Button type="submit" variant="accent" fullWidth loading={isLoading} disabled={!!success} style={{ borderRadius: '9999px' }}>
+          Send reset link <ArrowRight size={18} />
         </Button>
       </form>
     </AuthLayout>

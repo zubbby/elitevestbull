@@ -1,8 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Link, useNavigate, useSearchParams } from 'react-router-dom';
-import { motion } from 'framer-motion';
-import { AlertCircle, CheckCircle, Loader2 } from 'lucide-react';
-import Logo from '../components/Logo';
+import { AlertCircle, CheckCircle, Loader2, ArrowRight } from 'lucide-react';
+import { AuthLayout } from '../components/auth/AuthLayout';
 import api from '../api/axios';
 import { useAuth } from '../context/AuthContext';
 
@@ -54,158 +53,69 @@ const VerifyEmail = () => {
   const isSuccess = status === 'success';
   const isLoading = status === 'loading';
 
-  const successCta = () => {
-    if (accountCreated) {
-      return (
-        <button
-          type="button"
-          onClick={() => navigate('/dashboard')}
-          style={{
-            display: 'inline-block',
-            padding: '0.85rem 1.5rem',
-            borderRadius: 12,
-            background: 'var(--accent-color)',
-            color: '#fff',
-            fontWeight: 700,
-            fontSize: '0.9rem',
-            border: 'none',
-            cursor: 'pointer',
-          }}
-        >
-          Go to dashboard
-        </button>
-      );
-    }
-    return (
-      <Link
-        to="/login"
-        style={{
-          display: 'inline-block',
-          padding: '0.85rem 1.5rem',
-          borderRadius: 12,
-          background: 'var(--accent-color)',
-          color: '#fff',
-          fontWeight: 700,
-          fontSize: '0.9rem',
-          textDecoration: 'none',
-        }}
-      >
-        Sign in
-      </Link>
-    );
-  };
-
   return (
-    <motion.div
-      initial={{ opacity: 0, y: 20 }}
-      animate={{ opacity: 1, y: 0 }}
-      style={{
-        display: 'flex',
-        alignItems: 'center',
-        justifyContent: 'center',
-        minHeight: '100vh',
-        padding: '2rem 1.5rem',
-        background: 'var(--bg-color)',
-      }}
+    <AuthLayout
+      title={
+        isLoading
+          ? accountCreated
+            ? 'Creating your account…'
+            : 'Verifying your email…'
+          : isSuccess
+            ? accountCreated
+              ? 'Account created'
+              : 'Email verified'
+            : 'Verification failed'
+      }
+      subtitle={isLoading ? 'Please wait a moment.' : message}
+      footer={
+        !isLoading && !isSuccess ? (
+          <div style={{ marginTop: '2rem', textAlign: 'center' }}>
+            <Link to="/register" className="mkt-btn mkt-btn--primary" style={{ width: '100%' }}>
+              Back to registration <ArrowRight size={18} />
+            </Link>
+          </div>
+        ) : null
+      }
     >
-      <motion.div
-        style={{
-          width: '100%',
-          maxWidth: 420,
-          position: 'relative',
-          background: 'var(--surface-color)',
-          border: '1px solid var(--border-color)',
-          borderRadius: 20,
-          padding: '2.5rem',
-          overflow: 'hidden',
-          boxShadow: 'var(--shadow-lg)',
-          textAlign: 'center',
-        }}
-      >
-        <motion.div
-          style={{
-            position: 'absolute',
-            top: 0,
-            left: 0,
-            right: 0,
-            height: 3,
-            background: isSuccess
-              ? 'linear-gradient(90deg, #059669, #10b981)'
-              : 'linear-gradient(90deg, #2563eb, #7c3aed)',
-          }}
-        />
-
-        <Link to="/" style={{ display: 'inline-flex', justifyContent: 'center', marginBottom: '1.5rem' }}>
-          <Logo size={36} variant="icon" />
-        </Link>
-
-        {isLoading && (
+      <div style={{ textAlign: 'center' }}>
+        {isLoading ? (
+          <Loader2
+            size={40}
+            className="animate-spin"
+            style={{ margin: '0 auto', color: 'var(--mkt-accent)' }}
+          />
+        ) : (
           <>
-            <Loader2
-              size={40}
-              style={{
-                margin: '0 auto 1rem',
-                color: 'var(--accent-color)',
-                animation: 'spin 1s linear infinite',
-              }}
-            />
-            <h2 style={{ fontSize: '1.4rem', fontWeight: 700, marginBottom: '0.5rem' }}>
-              {accountCreated ? 'Creating your account…' : 'Verifying your email…'}
-            </h2>
-            <p style={{ fontSize: '0.88rem', color: 'var(--text-secondary)' }}>Please wait a moment.</p>
-          </>
-        )}
-
-        {!isLoading && (
-          <>
-            <motion.div
+            <div
               style={{
                 width: 56,
                 height: 56,
                 borderRadius: '50%',
-                margin: '0 auto 1rem',
+                margin: '0 auto 1.5rem',
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center',
                 background: isSuccess ? 'rgba(16,185,129,0.12)' : 'rgba(220,38,38,0.08)',
-                color: isSuccess ? '#10b981' : 'var(--danger-color)',
+                color: isSuccess ? 'var(--success-color)' : 'var(--danger-color)',
               }}
             >
               {isSuccess ? <CheckCircle size={28} /> : <AlertCircle size={28} />}
-            </motion.div>
-            <h2 style={{ fontSize: '1.4rem', fontWeight: 700, marginBottom: '0.75rem' }}>
-              {isSuccess
-                ? accountCreated
-                  ? 'Account created'
-                  : 'Email verified'
-                : 'Verification failed'}
-            </h2>
-            <p style={{ fontSize: '0.88rem', color: 'var(--text-secondary)', marginBottom: '1.5rem' }}>
-              {message}
-            </p>
-            {isSuccess ? (
-              successCta()
-            ) : (
-              <Link
-                to="/register"
-                style={{
-                  display: 'inline-block',
-                  padding: '0.85rem 1.5rem',
-                  borderRadius: 12,
-                  background: 'var(--accent-color)',
-                  color: '#fff',
-                  fontWeight: 700,
-                  fontSize: '0.9rem',
-                  textDecoration: 'none',
-                }}
+            </div>
+            {isSuccess && (
+              <button
+                type="button"
+                onClick={() => navigate(accountCreated ? '/dashboard' : '/login')}
+                className="mkt-btn mkt-btn--primary"
+                style={{ width: '100%' }}
               >
-                Back to registration
-              </Link>
+                {accountCreated ? 'Go to dashboard' : 'Sign in'}
+                <ArrowRight size={18} />
+              </button>
             )}
           </>
         )}
-      </motion.div>
-    </motion.div>
+      </div>
+    </AuthLayout>
   );
 };
 

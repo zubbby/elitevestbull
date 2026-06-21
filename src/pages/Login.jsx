@@ -1,7 +1,7 @@
 ﻿import { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
-import { Eye, EyeOff } from 'lucide-react';
+import { Eye, EyeOff, ArrowRight } from 'lucide-react';
 import { AuthLayout } from '../components/auth/AuthLayout';
 import { Field, Input, Button, AlertBanner } from '../components/ui';
 
@@ -86,8 +86,8 @@ const Login = () => {
           </div>
         </Field>
 
-        <Button type="submit" variant="accent" fullWidth loading={isLoading} style={{ marginTop: '0.5rem' }}>
-          Sign in
+        <Button type="submit" variant="accent" fullWidth loading={isLoading} style={{ marginTop: '0.5rem', borderRadius: '9999px' }}>
+          Sign in <ArrowRight size={18} />
         </Button>
       </form>
     </AuthLayout>

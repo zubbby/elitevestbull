@@ -12,7 +12,7 @@ import api from '../api/axios';
 const COMPARE_ROWS = [
   { feature: 'Balance-based qualification', detail: 'Your account balance at activation determines plan tier' },
   { feature: 'Published lock-in term', detail: 'Fixed duration disclosed before you participate' },
-  { feature: 'Guaranteed returns', detail: 'Published daily rates credited to your balance on schedule' },
+  { feature: 'Guaranteed returns', detail: 'Published daily credits applied to your balance on schedule' },
   { feature: 'Welcome bonus', detail: 'Applied where published on eligible activations' },
   { feature: 'Principal at term end', detail: 'Returns to balance per published platform rules' },
 ];
@@ -42,7 +42,7 @@ const Plans = () => {
         eyebrow="Capital allocation"
         breadcrumb="Plans"
         title="Investment plans built on published terms"
-        subtitle={`Structured programmes across ${COMPANY.sectorNames}. Review balance ranges, lock-in periods, and guaranteed daily returns before you activate.`}
+        subtitle={`Structured programmes across ${COMPANY.sectorNames}. Review balance ranges, lock-in periods, and guaranteed daily credits before you activate.`}
         image={MARKETING_IMAGES.plans.hero}
         imageAlt="Investment analytics and growth charts"
       />
@@ -96,7 +96,7 @@ const Plans = () => {
               <span className="mkt-eyebrow">Understanding returns</span>
               <h2 className="mkt-title">Guaranteed returns, clearly stated</h2>
               <p className="mkt-lead" style={{ margin: '0 auto' }}>
-                Published daily and term returns are guaranteed for your assigned plan tier. Profits are
+                Published daily and term credits are guaranteed for your assigned plan tier. Benefits are
                 credited to your balance every 24 hours from activation for the full programme duration.
               </p>
             </div>

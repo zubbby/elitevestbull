@@ -7,14 +7,14 @@ export const SECTOR_COUNT = 5;
 
 export const INVESTMENT_SECTORS = [
   {
-    key: 'crypto-mining',
-    title: 'Crypto Mining',
-    icon: 'mdi:bitcoin',
+    key: 'forex-trading',
+    title: 'Forex Trading & Liquidity',
+    icon: 'mdi:currency-usd',
     accent: '#2563eb',
     summary:
-      'Participation in digital-asset mining operations with structured capital allocation, operational oversight, and transparent reporting.',
+      'Participation in global foreign exchange markets with structured capital allocation, institutional liquidity access, and transparent reporting.',
     image:
-      'https://images.unsplash.com/photo-1621761191319-c6fb62004040?auto=format&fit=crop&w=900&q=80',
+      'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=900&q=80',
   },
   {
     key: 'agricultural-extension',
@@ -47,14 +47,13 @@ export const INVESTMENT_SECTORS = [
       'https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?auto=format&fit=crop&w=900&q=80',
   },
   {
-    key: 'gold',
-    title: 'Gold',
-    icon: 'mdi:gold',
+    key: 'private-equity',
+    title: 'Private Equity & Venture Capital',
+    icon: 'mdi:chart-line',
     accent: '#b8954a',
     summary:
-      'Participation in precious-metals programmes—from production assets to vault-grade allocation strategies—with documented terms and transparent client reporting.',
-    image:
-      'https://images.unsplash.com/photo-1518546305927-5a555bb7020d?auto=format&fit=crop&w=900&q=80',
+      'Strategic capital allocation into high-growth, mid-market enterprises and private corporate assets with structured governance, operational oversight, and documented exits.',
+    video: '/forex.mp4',
   },
 ];
 
@@ -65,11 +64,11 @@ export const COMPANY = {
   jurisdictionLong:
     'ElitevestBull operates from New York and serves clients in accordance with applicable New York law.',
   focusStatement:
-    'ElitevestBull facilitates client investment across crypto mining, agricultural extension, real estate development, oil & gas, and gold.',
+    'ElitevestBull facilitates client investment across forex trading, agricultural extension, real estate development, oil & gas, and private equity.',
   sectorNames:
-    'Crypto Mining · Agricultural Extension · Real Estate · Oil & Gas · Gold',
+    'Forex Trading · Agricultural Extension · Real Estate · Oil & Gas · Private Equity',
   heroEyebrow:
-    'New York · crypto · agriculture · real estate · oil & gas · gold',
+    'New York · forex · agriculture · real estate · oil & gas · private equity',
 
   registeredOffice: '364 5th Ave\nNew York\nNY 10005\nUS',
   postalAddress: '364 5th Ave\nNew York\nNY 10005\nUS',
@@ -89,8 +88,6 @@ export const COMPANY = {
   supportNote: 'Client support is available during New York business hours unless otherwise advised.',
 
   documents: {
-    certificateOfRegistration: '/documents/certificate-of-registration.pdf',
-    certificatePreview: '/documents/certificate-of-registration-preview.jpg',
     complianceVerification: '/documents/compliance-verification.pdf',
     compliancePreview: '/documents/compliance-verification-preview.jpg',
   },
@@ -137,14 +134,14 @@ export const MARKETING_IMAGES = {
     hero: imgUrl('1454165804608-c3d57bc86b40', 1920),
     consulting: imgUrl('1556761175-b413da4baf72', 1200),
     analytics: imgUrl('1551288049-bebda4e38f71', 1200),
-    wealth: imgUrl('1579621970790-7955bb2a8f7b', 1200),
+    wealth: imgUrl('1579621970563-ebec7560ff3e', 1200),
+    planning: imgUrl('1556761175-b413da4baf72', 1200),
     oil: imgUrl('1473341304170-971dccb5ac1e', 1200),
-    gold: imgUrl('1518546305927-5a555bb7020d', 1200),
   },
   security: {
     hero: imgUrl('1550751827-4bd374c3f58b', 1920),
     encryption: imgUrl('1563986768609-322da13575f3', 1200),
-    infrastructure: imgUrl('1451187583697-1c02d1c02f0d', 1200),
+    infrastructure: imgUrl('1486406146926-c627a92ad1ab', 1200),
   },
   clients: {
     hero: imgUrl('1521737711867-e3b97375f902', 1920),
@@ -173,12 +170,12 @@ export const PLATFORM_STATS = [
 export const HOME_HERO_SLIDES = [
   {
     id: 1,
-    title: 'Invest your money with high returns. Transparent reporting.',
+    title: 'Your journey to structured investment starts here.',
     subtitle:
       COMPANY.legalName +
-      ' connects client capital to vetted programmes across five core sectors—including oil & gas and gold—with published plan terms and a secure dashboard you can review anytime.',
+      ' connects client capital to vetted programmes across five core sectors—including oil & gas and private equity—with published plan terms and a secure dashboard you can review anytime.',
     ctaPrimary: 'Open client account',
-    ctaSecondary: 'Explore plans',
+    ctaSecondary: 'Contact us',
   },
   {
     id: 2,
@@ -207,7 +204,7 @@ export const WHY_CHOOSE = [
   },
   {
     title: 'Sector diversification',
-    desc: 'Allocate across crypto mining, agriculture, real estate, oil & gas, and gold through structured programmes—not ad-hoc trades.',
+    desc: 'Allocate across forex trading, agriculture, real estate, oil & gas, and private equity through structured programmes—not ad-hoc trades.',
   },
   {
     title: 'Verifiable governance',
@@ -245,7 +242,7 @@ export const HOME_FAQ = [
     q: 'What sectors does ElitevestBull invest in?',
     a:
       COMPANY.legalName +
-      ' facilitates client participation across crypto mining, agricultural extension, real estate, oil & gas, and gold. Each sector has structured plans with published terms.',
+      ' facilitates client participation across forex trading, agricultural extension, real estate, oil & gas, and private equity. Each sector has structured plans with published terms.',
   },
   {
     q: 'Are returns guaranteed?',
@@ -269,8 +266,8 @@ export const HOME_FAQ = [
 
 export const PLANS_FAQ = [
   {
-    q: 'What does the daily return rate mean?',
-    a: 'It is your guaranteed published rate. Each 24-hour cycle from activation, that percentage is applied to your investment amount and credited to your balance.',
+    q: 'What does the daily return mean?',
+    a: 'It is your guaranteed published daily credit. Each 24-hour cycle from activation, the published dollar amount is applied to your investment and credited to your balance.',
   },
   {
     q: 'Can I change plans mid-term?',
@@ -341,12 +338,12 @@ export const SERVICES_LIST = [
     benefits: ['Energy sector access', 'Published terms', 'Portal reporting'],
   },
   {
-    key: 'gold-programmes',
-    title: 'Gold & precious metals',
-    icon: 'mdi:gold',
+    key: 'private-equity-programmes',
+    title: 'Private Equity & Venture Capital',
+    icon: 'mdi:chart-line',
     summary:
-      'Allocation to precious-metals programmes with transparent projections, secure client reporting, and clear risk disclosure before activation.',
-    benefits: ['Precious metals exposure', 'Documented governance', 'Dashboard tracking'],
+      'Strategic capital allocation into high-growth, mid-market enterprises and private corporate assets with structured governance, operational oversight, and documented exits.',
+    benefits: ['Growth-stage access', 'Structured exits', 'Portfolio transparency'],
   },
 ];
 
@@ -360,7 +357,7 @@ export const ABOUT_VALUES = [
 export const ABOUT_MILESTONES = [
   { year: 'Foundation', title: 'New York incorporation', desc: 'Established with registered office in New York and sector-focused mandate.' },
   { year: 'Platform', title: 'Client portal launch', desc: 'Secure dashboard for balances, plans, deposits, withdrawals, and activity history.' },
-  { year: 'Sectors', title: 'Five-sector model', desc: 'Structured programmes across crypto mining, agriculture, real estate, oil & gas, and gold.' },
+  { year: 'Sectors', title: 'Five-sector model', desc: 'Structured programmes across forex trading, agriculture, real estate, oil & gas, and private equity.' },
   { year: 'Today', title: 'Ongoing compliance', desc: 'Published registration, risk, and privacy materials with continuous platform improvements.' },
 ];
 
@@ -396,7 +393,7 @@ export const CLIENT_CASE_STUDIES = [
   },
   {
     title: 'Dashboard-driven monitoring',
-    sector: 'Crypto mining',
+    sector: 'Forex Trading & Liquidity',
     summary:
       'A business owner tracks plan status and distributions through the client portal, reducing reliance on email updates for routine activity.',
     outcome: 'Self-service visibility',

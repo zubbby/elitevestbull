@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Link, useNavigate, useSearchParams } from 'react-router-dom';
-import { Eye, EyeOff } from 'lucide-react';
+import { Eye, EyeOff, ArrowRight } from 'lucide-react';
 import { AuthLayout } from '../components/auth/AuthLayout';
 import { Field, Input, Button, AlertBanner } from '../components/ui';
 import api from '../api/axios';
@@ -105,8 +105,8 @@ const ResetPassword = () => {
               minLength={8}
             />
           </Field>
-          <Button type="submit" variant="accent" fullWidth loading={isLoading}>
-            Update password
+          <Button type="submit" variant="accent" fullWidth loading={isLoading} style={{ borderRadius: '9999px' }}>
+            Update password <ArrowRight size={18} />
           </Button>
         </form>
       )}

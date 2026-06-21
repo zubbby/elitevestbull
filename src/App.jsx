@@ -67,7 +67,7 @@ function AppContent({ theme, toggleTheme }) {
       <ScrollToTop />
       <SeoHead />
       {!isDashboard && (
-        <header className="public-site-header">
+        <header className={`public-site-header${isHome ? '' : ' public-site-header--inner'}`}>
           <TradingViewTicker theme={theme} />
           <Navbar theme={theme} toggleTheme={toggleTheme} />
         </header>

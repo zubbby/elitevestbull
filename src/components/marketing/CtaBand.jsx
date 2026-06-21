@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { ChevronDown } from 'lucide-react';
+import { ChevronDown, ArrowRight } from 'lucide-react';
 import { Icon } from '@iconify/react';
 import { motion, useReducedMotion } from 'framer-motion';
 import { easeOut } from '../../lib/motion';
@@ -127,6 +127,7 @@ const CtaBand = ({
       <div className="mkt-cta-band__actions">
         <Link to={primaryTo} className="mkt-btn mkt-btn--primary">
           {primaryLabel}
+          <ArrowRight size={18} aria-hidden="true" />
         </Link>
         {secondaryLabel && secondaryTo && (
           <Link to={secondaryTo} className="mkt-btn mkt-btn--outline-light">

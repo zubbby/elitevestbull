@@ -5,19 +5,19 @@ export const SITE_NAME = 'ElitevestBull';
 export const SITE_LOCALE = 'en_US';
 
 export const DEFAULT_TITLE =
-  'ElitevestBull | Crypto Mining, Agriculture & Real Estate Investment — New York';
+  'ElitevestBull | Forex Trading, Agriculture & Real Estate Investment — New York';
 
 export const DEFAULT_DESCRIPTION =
-  'ElitevestBull is a New York–based investment platform for structured participation in crypto mining, agriculture, real estate, oil & gas, and gold. Published plan terms, secure client portal, and professional support.';
+  'ElitevestBull is a New York–based investment platform for structured participation in forex trading, agriculture, real estate, oil & gas, and private equity. Published plan terms, secure client portal, and professional support.';
 
 export const DEFAULT_KEYWORDS = [
   'ElitevestBull',
   'New York investment',
-  'crypto mining investment',
+  'forex trading investment',
   'agricultural extension investment',
   'real estate development investment',
   'oil and gas investment',
-  'gold investment platform',
+  'private equity investment',
   'structured investment plans',
   'US investment platform',
 ].join(', ');
@@ -46,17 +46,17 @@ export const ROUTE_SEO = {
   '/plans': {
     title: 'Investment Plans | ElitevestBull',
     description:
-      'Compare structured investment plans across crypto mining, agriculture, real estate, oil & gas, and gold with clear terms and transparent reporting.',
+      'Compare structured investment plans across forex trading, agriculture, real estate, oil & gas, and private equity with clear terms and transparent reporting.',
   },
   '/about': {
     title: 'About Us | ElitevestBull — New York',
     description:
-      'Learn about ElitevestBull: New York governance, five-sector focus including oil & gas and gold, and how we serve clients.',
+      'Learn about ElitevestBull: New York governance, five-sector focus including oil & gas and private equity, and how we serve clients.',
   },
   '/services': {
     title: 'Services | ElitevestBull',
     description:
-      'Client onboarding, portfolio reporting, deposits and withdrawals, and support for investments in crypto mining, agriculture, and real estate development.',
+      'Client onboarding, portfolio reporting, deposits and withdrawals, and support for investments in forex trading, agriculture, and real estate development.',
   },
   '/security': {
     title: 'Security & Compliance | ElitevestBull',
