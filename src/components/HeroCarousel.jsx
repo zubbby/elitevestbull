@@ -49,14 +49,19 @@ const HeroCarousel = () => {
         <div className="embla__container">
           {HOME_HERO_SLIDES.map((slide, index) => (
             <div className="embla__slide" key={slide.id}>
-              <div
-                className="slide-background"
-                style={{ backgroundImage: `url(${MARKETING_IMAGES.home.hero[index]})` }}
-              >
-                <div className="slide-overlay" aria-hidden="true" />
+              <div className="slide-background" aria-hidden="true">
+                <img
+                  className="slide-background__img"
+                  src={MARKETING_IMAGES.home.hero[index]}
+                  alt=""
+                  loading={index === 0 ? 'eager' : 'lazy'}
+                  decoding="async"
+                  draggable={false}
+                />
+                <div className="slide-overlay" />
               </div>
 
-              <div className="slide-content container h-full flex items-center">
+              <div className="slide-content container">
                 <motion.div
                   className="slide-content-inner max-w-2xl"
                   initial={{ opacity: 0, y: 24 }}

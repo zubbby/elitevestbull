@@ -93,10 +93,29 @@
   --public-ticker-height: 46px;
   --public-navbar-height: 3.5rem;
   --public-header-height: calc(var(--public-ticker-height) + var(--public-navbar-height));
+  /* Content clearance below fixed header (heroes, etc.) */
+  --public-hero-offset: calc(var(--public-header-height) + 2rem + env(safe-area-inset-top, 0px));
   --radius-xl: 20px;
   --radius-card: 22px;
   --radius-control: 16px;
   --radius-full: 9999px;
+}
+
+/* Floating capsule navbar is taller than the desktop inline bar */
+@media (max-width: 1023px) {
+  :root {
+    --public-navbar-height: 4.25rem;
+    --public-hero-offset: calc(var(--public-header-height) + 1.5rem + env(safe-area-inset-top, 0px));
+  }
+}
+
+@media (max-width: 768px) {
+  :root {
+    /* ticker + wrapper padding + capsule + inner row */
+    --public-navbar-height: 5rem;
+    --public-header-height: calc(var(--public-ticker-height) + var(--public-navbar-height));
+    --public-hero-offset: calc(var(--public-header-height) + 1.25rem + env(safe-area-inset-top, 0px));
+  }
 }
 
 .dark {
