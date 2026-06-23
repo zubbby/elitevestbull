@@ -18,15 +18,15 @@ const SERVICE_ICONIFY = {
 };
 
 const SERVICE_IMAGES = [
-  MARKETING_IMAGES.services.consulting,      // 0: investment-management
-  MARKETING_IMAGES.services.analytics,       // 1: portfolio-strategy
-  MARKETING_IMAGES.services.planning,        // 2: financial-planning (NEW)
-  MARKETING_IMAGES.services.consulting,      // 3: asset-management
+  MARKETING_IMAGES.services.investment,      // 0: investment-management
+  MARKETING_IMAGES.services.portfolio,       // 1: portfolio-strategy
+  MARKETING_IMAGES.services.planning,        // 2: financial-planning
+  MARKETING_IMAGES.services.asset,           // 3: asset-management
   MARKETING_IMAGES.services.analytics,       // 4: market-analytics
   MARKETING_IMAGES.services.wealth,          // 5: wealth-growth
-  MARKETING_IMAGES.services.consulting,      // 6: risk-management
+  MARKETING_IMAGES.services.risk,            // 6: risk-management
   MARKETING_IMAGES.services.oil,             // 7: oil-gas-programmes
-  MARKETING_IMAGES.services.consulting,      // 8: private-equity-programmes
+  MARKETING_IMAGES.services.privateEquity,   // 8: private-equity-programmes
 ];
 
 const Services = () => (

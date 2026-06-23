@@ -132,11 +132,15 @@ export const MARKETING_IMAGES = {
   },
   services: {
     hero: imgUrl('1454165804608-c3d57bc86b40', 1920),
-    consulting: imgUrl('1556761175-b413da4baf72', 1200),
+    investment: imgUrl('1460925895917-afdab827c52f', 1200),
+    portfolio: imgUrl('1551288049-bebda4e38f71', 1200),
+    planning: imgUrl('1561070791-2526d30994b5', 1200),
+    asset: imgUrl('1579621970563-ebec7560ff3e', 1200),
     analytics: imgUrl('1551288049-bebda4e38f71', 1200),
     wealth: imgUrl('1579621970563-ebec7560ff3e', 1200),
-    planning: imgUrl('1556761175-b413da4baf72', 1200),
+    risk: imgUrl('1563986768609-322da13575f3', 1200),
     oil: imgUrl('1473341304170-971dccb5ac1e', 1200),
+    privateEquity: imgUrl('1486406146926-c627a92ad1ab', 1200),
   },
   security: {
     hero: imgUrl('1550751827-4bd374c3f58b', 1920),
