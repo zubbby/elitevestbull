@@ -1,8 +1,8 @@
-﻿const Logo = ({ size = 32, variant = 'full', className = '' }) => {
+const Logo = ({ size = 32, variant = 'full', className = '' }) => {
   const icon = (
     <img
       src="/logo.png"
-      alt="Elvarex Portfolio"
+      alt="Elitevest Bull"
       width={size}
       height={size}
       className={className}
@@ -45,4 +45,3 @@
 };
 
 export default Logo;
-
