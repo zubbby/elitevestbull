@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom';
 import { Target, Users, Globe2, Activity, Lock, ChevronRight, Eye } from 'lucide-react';
 import { MarketingHero } from '../components/marketing/PageHero';
 import SectorCards from '../components/marketing/SectorCards';
+import { PartnersGrid } from '../components/PartnersGrid';
 import CtaBand, { ScrollReveal, StatsBand, SectorIconRail } from '../components/marketing/CtaBand';
 import { COMPANY } from '../content/company';
 import { ABOUT_VALUES, ABOUT_MILESTONES, ABOUT_TEAM, PLATFORM_STATS } from '../content/company';
@@ -15,7 +16,7 @@ const About = () => (
       eyebrow="Our firm"
       breadcrumb="About"
       title={`Building trust through transparency`}
-      subtitle={`${COMPANY.legalName} is a ${COMPANY.jurisdiction}–based platform for structured investment across ${COMPANY.sectorNames}. We combine sector expertise with documented governance and a client portal designed for clarity.`}
+      subtitle={`${COMPANY.legalName} is a ${COMPANY.jurisdiction}–based platform for structured investment across ${COMPANY.sectorNames}. We combine sector expertise with documented governance and transparent client services.`}
       image={MARKETING_IMAGES.about.hero}
       imageAlt="Modern corporate office"
     />
@@ -190,6 +191,8 @@ const About = () => (
       </div>
     </section>
 
+    <PartnersGrid />
+
     <section className="mkt-section mkt-section--navy">
       <div className="mkt-container">
         <div className="mkt-split">
@@ -198,7 +201,7 @@ const About = () => (
               <span className="mkt-eyebrow">Global presence</span>
               <h2 className="mkt-title">Headquartered in New York, serving clients worldwide</h2>
               <p className="mkt-lead">
-                {COMPANY.jurisdictionLong} Our registered office in Auckland anchors operations,
+                {COMPANY.jurisdictionLong} Our registered office in New York anchors operations,
                 while the client portal provides secure access from anywhere.
               </p>
               <p className="mkt-lead" style={{ marginTop: '1rem' }}>
