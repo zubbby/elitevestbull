@@ -195,7 +195,7 @@ const Partners = () => {
               },
               {
                 q: 'What are typical trading fees?',
-                a: 'Fees vary by partner and account type. Published fee schedules are available on each partner's website. We do not mark up partner fees.',
+                a: 'Fees vary by partner and account type. Published fee schedules are available on each partner\'s website. We do not mark up partner fees.',
               },
               {
                 q: 'Can I trade on multiple platforms?',
