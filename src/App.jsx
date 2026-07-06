@@ -23,6 +23,7 @@ import Affiliate from './pages/Affiliate'
 import Plans from './pages/Plans'
 import About from './pages/About'
 import Services from './pages/Services'
+import Partners from './pages/Partners'
 import Security from './pages/Security'
 import Contact from './pages/Contact'
 import Testimonial from './pages/Testimonial'
@@ -82,6 +83,7 @@ function AppContent({ theme, toggleTheme }) {
           <Route path="/plans" element={<Plans />} />
           <Route path="/about" element={<About />} />
           <Route path="/services" element={<Services />} />
+          <Route path="/partners" element={<Partners />} />
           <Route path="/security" element={<Security />} />
           <Route path="/contact" element={<Contact />} />
           <Route path="/testimonials" element={<Testimonial />} />
