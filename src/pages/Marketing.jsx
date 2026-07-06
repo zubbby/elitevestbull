@@ -12,6 +12,7 @@ import {
 import HeroCarousel from '../components/HeroCarousel';
 import SectorCards from '../components/marketing/SectorCards';
 import PlanCard from '../components/marketing/PlanCard';
+import { PartnersGrid } from '../components/PartnersGrid';
 import CtaBand, {
   ScrollReveal,
   StatsBand,
@@ -201,6 +202,8 @@ const Marketing = () => {
           </div>
         </div>
       </section>
+
+      <PartnersGrid />
 
       <section id="plans" className="mkt-section mkt-section--alt">
         <div className="mkt-container">
