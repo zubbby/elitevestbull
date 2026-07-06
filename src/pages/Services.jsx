@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom';
 import { ChevronRight } from 'lucide-react';
 import { MarketingHero } from '../components/marketing/PageHero';
 import SectorCards from '../components/marketing/SectorCards';
+import { PartnersGrid } from '../components/PartnersGrid';
 import CtaBand, { ScrollReveal, MktIcon, SectorIconRail } from '../components/marketing/CtaBand';
 import { COMPANY, SERVICES_LIST, MARKETING_IMAGES } from '../content/company';
 
@@ -145,6 +146,8 @@ const Services = () => (
         </div>
       </div>
     </section>
+
+    <PartnersGrid />
 
     <CtaBand
       title="Ready to participate?"
